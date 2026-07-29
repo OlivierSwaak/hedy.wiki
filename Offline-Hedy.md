@@ -20,19 +20,19 @@ If your operating system and/or architecture is not supported please let us know
 # Installing Offline Hedy
 
 In the following section the installation instructions shall be split up for each operating system:
-- [Windows](#windows)
-- [MacOS](#macos)
-- [Ubuntu](#ubuntu)
+- [Windows](#installing-on-windows)
+- [MacOS](#installing-on-macos)
+- [Ubuntu](#installing-on-ubuntu)
 
-## Windows
-
-Test
-
-# MacOS
+## Installing on Windows
 
 Test
 
-# Ubuntu
+## Installing on MacOS
+
+Test
+
+## Installing on Ubuntu
 
 Test
 
