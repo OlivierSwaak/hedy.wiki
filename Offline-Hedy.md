@@ -105,5 +105,5 @@ When launching Offline Hedy, the terminal will list some websites from which you
 
 <img alt="terminal" src="https://github.com/user-attachments/assets/6834526e-6fb9-4897-8aa8-9664bd861db1" />
 
-`http://localhost/` will only work on this machine, but the other links should be accessible from other computers on your local network. Make sure the student laptops and the host machine are on the same network, your students will then be able to connect to the hosted Offline Hedy just as they would be able to connect to the online service.
+`http://localhost/` will only work on this machine, but the other links should be accessible from other computers on your local network. Make sure the student laptops and the host machine are on the same network, your students will then be able to connect to the hosted Offline Hedy just as they would be able to connect to the online service. Please keep in mind that the address might change each time you re-launch Offline Hedy.
 
