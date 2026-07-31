@@ -33,15 +33,21 @@ In the following section the installation instructions shall be split up for eac
 ## Installing on Windows
 
 1. Unpack the downloaded zip-file in the wanted location by right-clicking the file and selecting 'Extract All...'.
-1. Open the extracted folder and launch the Hedy executable.
-<img width="1670" height="848" alt="Extracted folder" src="https://github.com/user-attachments/assets/91372248-193f-4813-9bbf-6a844909e6dc" />
-1. (On first launch) you will probably get a security warning from Microsoft Defender SmartScreen warning you about the unrecognised app.
-<img width="534" height="500" alt="Windows SmartScreen defender screenshot" src="https://github.com/user-attachments/assets/6d195b31-0ce6-489f-8355-07d994bfa453" />
-1. Press <u>More info</u> and click <b>Run anyway</b>.
-<img width="534" height="500" alt="Windows SmartScreen defender screenshot more info" src="https://github.com/user-attachments/assets/3220647d-0624-4a1e-86e0-f71fb2ecab5b" />
-1. This shall then open a Command Prompt window, which, in turn, will open a browser window.
-1. You will most likely also get a notification from Windows Firewall asking whether or not you want Hedy to be able to access the local network. It is necessary to allow this if you want to use the aforementioned single host setup. For the individual hosts, it does not matter if you allow this or not.
-1. If everything worked correctly you should now see the Hedy homepage.
+2. Open the extracted folder and launch the Hedy executable.
+
+<img alt="Extracted folder" src="https://github.com/user-attachments/assets/91372248-193f-4813-9bbf-6a844909e6dc" />
+
+3. (On first launch) you will probably get a security warning from Microsoft Defender SmartScreen warning you about the unrecognised app.
+
+<img alt="Windows SmartScreen defender screenshot" src="https://github.com/user-attachments/assets/6d195b31-0ce6-489f-8355-07d994bfa453" />
+
+4. Press <u>More info</u> and click <b>Run anyway</b>.
+
+<img alt="Windows SmartScreen defender screenshot more info" src="https://github.com/user-attachments/assets/3220647d-0624-4a1e-86e0-f71fb2ecab5b" />
+
+5. This shall then open a Command Prompt window, which, in turn, will open a browser window.
+6. You will most likely also get a notification from Windows Firewall asking whether or not you want Hedy to be able to access the local network. It is necessary to allow this if you want to use the aforementioned single host setup. For the individual hosts, it does not matter if you allow this or not.
+7. If everything worked correctly you should now see the Hedy homepage.
 
 
 ## Installing on MacOS
