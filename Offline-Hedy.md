@@ -32,7 +32,7 @@ In the following section the installation instructions shall be split up for eac
 
 ## Installing on Windows
 
-1. Unpack the downloaded zip-file in the wanted location by right-clicking the file and selecting 'Extract All...'.
+1. Unpack the downloaded zip-file in the desired location by right-clicking the file, selecting 'Extract All...', and selecting the correct folder.
 2. Open the extracted folder and launch the Hedy executable.
 
 <img alt="Extracted folder" src="https://github.com/user-attachments/assets/91372248-193f-4813-9bbf-6a844909e6dc" />
@@ -47,17 +47,47 @@ In the following section the installation instructions shall be split up for eac
 
 5. This shall then open a Command Prompt window, which, in turn, will open a browser window.
 6. You will most likely also get a notification from Windows Firewall asking whether or not you want Hedy to be able to access the local network. It is necessary to allow this if you want to use the aforementioned single host setup. For the individual hosts, it does not matter if you allow this or not.
-7. If everything worked correctly you should now see the Hedy homepage.
+7. If everything worked correctly you should now see the Hedy homepage. If no browser window was opened you can either ctrl+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
 
 
 ## Installing on MacOS
 
-1. Unpack the downloaded zip-file.
-2. 
+1. Unpack the downloaded zip-file and move it to the desired location.
+2. Open the extracted folder and launch the Hedy executable.
+
+<img alt="Extracted folder" src="https://github.com/user-attachments/assets/1a35f9c7-de12-4c3d-8227-eda89b3c06df" />
+
+3. (On first launch) you will probably get an error that _"hedy" could not be opened_. Please press 'Done' (and not 'Move to Trash').
+
+<img alt="Hedy could not be opened warning" src="https://github.com/user-attachments/assets/d3e26594-ac94-4570-8b2c-c2b072cc0cb9" />
+
+4. Open the System settings of your Mac and go to Privacy and Security. Scroll down to Security where you will see a notification _"hedy" was blocked to protect your mac_. Press 'Open Anyway'.
+
+<img alt="Privacy and security hedy not opened" src="https://github.com/user-attachments/assets/ed8acddc-4923-4adc-9fed-608e348fc61c" />
+
+5. You will get a pop-up reminding that apple could not verify that the software is free from malware. Press 'Open Anyway' once more.
+
+<img alt="Hedy not verified warning" src="https://github.com/user-attachments/assets/b3c90bed-6b33-4e7e-8c38-c9f3aebf8a7a" />
+
+6. This will be followed by another pop up where you can use touch-id or the password of the system to verify you want to open Hedy.
+
+<img alt="Touch id or password to verify Hedy" src="https://github.com/user-attachments/assets/54543d12-fc63-4f8d-94f3-df9a034ba8e4" />
+
+7. This will finally open a Terminal window which launches Hedy. This is probably followed by a pop-up asking for access to the folder in which hedy is located. Please allow this.
+
+<img alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" />
+
+8. If everything went well, this should now open a browser window which shows the Hedy homepage. If no browser window was opened you can either command+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
+
 
 ## Installing on Ubuntu
 
-Test
+1. Unpack the downloaded zip-file in the desired location using e.g. `unzip file.zip -d destination_folder`.
+2. Go to the extracted folder and launch the Hedy executable with sudo rights using `sudo ./hedy`.
+3. This shall open a browser window if possible which shows the Hedy homepage. If no browser window was opened you can either ctrl+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
+
 
 # Using Offline Hedy
+
+
 
