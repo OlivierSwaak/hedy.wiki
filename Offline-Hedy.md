@@ -6,7 +6,7 @@ Offline Hedy is currently available for:
 - Ubuntu x64 and arm64
 
 There are two ways you can use Offline Hedy: you can either download the application on the laptops of every student (individual hosts) or you can use **one** machine to host the application and let each student connect to the host machine via a local network (single host).
-<img width="1280" height="720" alt="Hedy_manual_modes" src="https://github.com/user-attachments/assets/b90977b7-63ca-405a-bf95-b641dca31b97" />
+<img alt="Hedy_manual_modes" src="https://github.com/user-attachments/assets/b90977b7-63ca-405a-bf95-b641dca31b97" />
 If you simply want your students to have access to and be able to work on the problems, it is recommended to use this first mode where you download Offline Hedy on every laptop. This is slightly more tedious to set up as you have to download it on every computer, but will be easier during 'everyday use'. This does come with the downside that you, the teacher, cannot check the work of your students. (This mode is also recommended for use in outreach-like events where access to the problems is more important than checking the code and giving a grade.)
 
 The single host mode might be preferred if you want to enjoy the full capabilities our online service offers or if the operating system of the student machines is not supported. In this mode the host computer acts as the server on which the website is hosted. So, your students can easily connect to Offline Hedy using only their browser and you will be able to use it as you would our online service. You can create classes, alter which exercises are shown to your students, and check the submitted code. However, to do this you must still have a local network set up to which all laptops are connected. 
