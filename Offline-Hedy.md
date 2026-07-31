@@ -39,11 +39,11 @@ In the following section the installation instructions shall be split up for eac
 
 3. (On first launch) you will probably get a security warning from Microsoft Defender SmartScreen warning you about the unrecognised app.
 
-<img alt="Windows SmartScreen defender screenshot" src="https://github.com/user-attachments/assets/6d195b31-0ce6-489f-8355-07d994bfa453" />
+<p align="center"><img width="400px" alt="Windows SmartScreen defender screenshot" src="https://github.com/user-attachments/assets/6d195b31-0ce6-489f-8355-07d994bfa453" /></p>
 
 4. Press <u>More info</u> and click <b>Run anyway</b>.
 
-<img alt="Windows SmartScreen defender screenshot more info" src="https://github.com/user-attachments/assets/3220647d-0624-4a1e-86e0-f71fb2ecab5b" />
+<p align="center"><img width="400px" alt="Windows SmartScreen defender screenshot more info" src="https://github.com/user-attachments/assets/3220647d-0624-4a1e-86e0-f71fb2ecab5b" /></p>
 
 5. This shall then open a Command Prompt window, which, in turn, will open a browser window.
 6. You will most likely also get a notification from Windows Firewall asking whether or not you want Hedy to be able to access the local network. It is necessary to allow this if you want to use the aforementioned single host setup. For the individual hosts, it does not matter if you allow this or not.
@@ -59,7 +59,7 @@ In the following section the installation instructions shall be split up for eac
 
 3. (On first launch) you will probably get an error that _"hedy" could not be opened_. Please press 'Done' (and not 'Move to Trash').
 
-<img width="200px" alt="Hedy could not be opened warning" src="https://github.com/user-attachments/assets/d3e26594-ac94-4570-8b2c-c2b072cc0cb9" />
+<p align="center"><img width="400px" alt="Hedy could not be opened warning" src="https://github.com/user-attachments/assets/d3e26594-ac94-4570-8b2c-c2b072cc0cb9" /></p>
 
 4. Open the System settings of your Mac and go to Privacy and Security. Scroll down to Security where you will see a notification _"hedy" was blocked to protect your mac_. Press 'Open Anyway'.
 
@@ -67,15 +67,15 @@ In the following section the installation instructions shall be split up for eac
 
 5. You will get a pop-up reminding that apple could not verify that the software is free from malware. Press 'Open Anyway' once more.
 
-<img width="200px" alt="Hedy not verified warning" src="https://github.com/user-attachments/assets/b3c90bed-6b33-4e7e-8c38-c9f3aebf8a7a" />
+<p align="center"><img width="400px" alt="Hedy not verified warning" src="https://github.com/user-attachments/assets/b3c90bed-6b33-4e7e-8c38-c9f3aebf8a7a" /></p>
 
 6. This will be followed by another pop up where you can use touch-id or the password of the system to verify you want to open Hedy.
 
-<img width="200px" alt="Touch id or password to verify Hedy" src="https://github.com/user-attachments/assets/54543d12-fc63-4f8d-94f3-df9a034ba8e4" />
+<p align="center"><img width="400px" alt="Touch id or password to verify Hedy" src="https://github.com/user-attachments/assets/54543d12-fc63-4f8d-94f3-df9a034ba8e4" /></p>
 
 7. This will finally open a Terminal window which launches Hedy. This is probably followed by a pop-up asking for access to the folder in which hedy is located. Please allow this.
 
-<img width="200px" alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" />
+<p align="center"><img width="400px" alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" /></p>
 
 8. If everything went well, this should now open a browser window which shows the Hedy homepage. If no browser window was opened you can either command+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
 
