@@ -47,7 +47,7 @@ In the following section the installation instructions shall be split up for eac
 
 5. This shall then open a Command Prompt window, which, in turn, will open a browser window.
 6. You will most likely also get a notification from Windows Firewall asking whether or not you want Hedy to be able to access the local network. It is necessary to allow this if you want to use the aforementioned single host setup. For the individual hosts, it does not matter if you allow this or not.
-7. If everything worked correctly you should now see the Hedy homepage. If no browser window was opened you can either ctrl+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
+7. If everything worked correctly you should now see the Hedy homepage. If no browser window was opened you can either ctrl+click one of the hyperlinks in the Command Prompt or go to `http://localhost/` in your browser manually.
 
 
 ## Installing on MacOS
@@ -77,17 +77,33 @@ In the following section the installation instructions shall be split up for eac
 
 <p align="center"><img width="400px" alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" /></p>
 
-8. If everything went well, this should now open a browser window which shows the Hedy homepage. If no browser window was opened you can either command+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
+8. If everything went well, this should now open a browser window which shows the Hedy homepage. If no browser window was opened you can either command+click one of the hyperlinks in the Command Prompt or go to `http://localhost/` in your browser manually.
 
 
 ## Installing on Ubuntu
 
 1. Unpack the downloaded zip-file in the desired location using e.g. `unzip file.zip -d destination_folder`.
 2. Go to the extracted folder and launch the Hedy executable with sudo rights using `sudo ./hedy`.
-3. This shall open a browser window if possible which shows the Hedy homepage. If no browser window was opened you can either ctrl+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
+3. This shall open a browser window if possible which shows the Hedy homepage. If no browser window was opened you can either ctrl+click one of the hyperlinks in the Command Prompt or go to `http://localhost/` in your browser manually.
 
 
 # Using Offline Hedy
 
+## Individual hosts
 
+If every student machine has a copy of Offline Hedy installed, launching Hedy, going to `http://localhost/` in their browser (which should happen automatically) and pressing **Let's get started!** on the homepage is enough to get started with Hedy!
+If the browser is accidentally closed, reopening the browser and going back to `http://localhost/` should reopen Hedy.
+To fully close Hedy please use ctrl+C in the command prompt/terminal and close the terminal window if this did not happen automatically.
+
+### Usage at outreach-like events.
+
+At outreach-like events if you connect to Offline Hedy using a private browser window, you can reset progress made on the computer by simply closing the private window and reopening it (the terminal/command prompt can keep running and does not need to be relaunched). User progress is stored in the cookies, so reopening the private window should forget any progress made.
+
+## Single host
+
+When launching Offline Hedy, the terminal will list some websites from which you will be able to access the hosted service.
+
+<img alt="terminal" src="https://github.com/user-attachments/assets/6834526e-6fb9-4897-8aa8-9664bd861db1" />
+
+`http://localhost/` will only work on this machine, but the other links should be accessible from other computers on your local network. Make sure the student laptops and the host machine are on the same network, your students will then be able to connect to the hosted Offline Hedy just as they would be able to connect to the online service.
 
