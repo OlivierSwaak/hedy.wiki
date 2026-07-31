@@ -75,7 +75,7 @@ In the following section the installation instructions shall be split up for eac
 
 7. This will finally open a Terminal window which launches Hedy. This is probably followed by a pop-up asking for access to the folder in which hedy is located. Please allow this.
 
-<img alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" />
+<img height="20%" alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" />
 
 8. If everything went well, this should now open a browser window which shows the Hedy homepage. If no browser window was opened you can either command+click one of the hyperlinks in the Command Prompt or go to `http://localhost` in your browser manually.
 
