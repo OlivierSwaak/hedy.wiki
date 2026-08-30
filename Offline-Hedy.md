@@ -59,7 +59,7 @@ In the following section the installation instructions shall be split up for eac
 
 <img alt="Extracted folder" src="https://github.com/user-attachments/assets/1a35f9c7-de12-4c3d-8227-eda89b3c06df" />
 
-3. (On first launch) you will probably get an error that _"hedy" could not be opened_. Please press 'Done' (and <span style="color:red">not</span> 'Move to Trash').
+3. (On first launch) you will probably get an error that _"hedy" could not be opened_. Please press 'Done' (and $${\color{red}not}$$ 'Move to Trash').
 
 <p align="center"><img width="400px" alt="Hedy could not be opened warning" src="https://github.com/user-attachments/assets/d3e26594-ac94-4570-8b2c-c2b072cc0cb9" /></p>
 
