@@ -67,7 +67,7 @@ In the following section the installation instructions shall be split up for eac
 
 <img alt="Privacy and security hedy not opened" src="https://github.com/user-attachments/assets/ed8acddc-4923-4adc-9fed-608e348fc61c" />
 
-5. You will get a pop-up reminding that apple could not verify that the software is free from malware. Press 'Open Anyway' once more.
+5. You will get a pop-up reminding that Apple could not verify that the software is free from malware. Press 'Open Anyway' once more.
 
 <p align="center"><img width="400px" alt="Hedy not verified warning" src="https://github.com/user-attachments/assets/b3c90bed-6b33-4e7e-8c38-c9f3aebf8a7a" /></p>
 
