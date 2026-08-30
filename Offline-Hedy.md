@@ -109,3 +109,17 @@ When launching Offline Hedy, the terminal will list some websites from which you
 
 `http://localhost/` will only work on this machine, but the other links should be accessible from other computers on your local network. Make sure the student laptops and the host machine are on the same network, your students will then be able to connect to the hosted Offline Hedy just as they would be able to connect to the online service. Please keep in mind that the address might change each time you re-launch Offline Hedy.
 
+### Setting up a teacher account
+
+Since the host computer is simply replacing our servers, you still need to follow all the steps of setting up a teacher account, creating student accounts for your class and distributing them among your students, just as you would on ![](https://hedy.org/).
+
+You can set up a teacher account by going to `http://localhost/invite/newteacher` and selecting 'Create account'. 
+
+<img alt="image" src="https://github.com/user-attachments/assets/6ffff2c0-ff05-4196-bcab-bdfc7ebe46bf" />
+
+nd finally clicking 'Teacher'.
+
+You can also use the built-in teacher accounts we have, with username `teacher1` and password `123456`.
+
+### Upgrading to a newer version
+
