@@ -115,13 +115,18 @@ Since the host computer is simply replacing our servers, you still need to follo
 
 You can set up a teacher account by going to `http://localhost/invite/newteacher` and selecting 'Create account'. 
 
-<img alt="image" src="https://github.com/user-attachments/assets/6ffff2c0-ff05-4196-bcab-bdfc7ebe46bf" />
+<img alt="newteacher screen" src="https://github.com/user-attachments/assets/6ffff2c0-ff05-4196-bcab-bdfc7ebe46bf" />
 
 Then, select 'Teacher' and continue the sign-up process. 
 
-<img alt="image" src="https://github.com/user-attachments/assets/1e58f90a-6d19-4dc4-bc74-d2d0a915773e" />
+<img alt="student or teacher select" src="https://github.com/user-attachments/assets/1e58f90a-6d19-4dc4-bc74-d2d0a915773e" />
 
 You can also use the built-in teacher account we have, with username `teacher1` and password `123456`.
 
 ### Upgrading to a newer version
 
+All data concerning the teachers, the students, and their submissions is stored in the `database.json` file which is located in the same folder as the executable.
+
+<img alt="Extracted folder" src="https://github.com/user-attachments/assets/91372248-193f-4813-9bbf-6a844909e6dc" />
+
+If you wish to upgrade Offline Hedy to a newer version, you can simply download the newest version from our releases page and follow this guide once again to properly install it. Finally, to transfer the data between versions, you should replace the `database.json` file in the folder containing the new version with the `database.json` from the folder containing the version you were previously using. After launching the new version, double-check if all data is still there by logging into your account. If this is not the case please try again!
