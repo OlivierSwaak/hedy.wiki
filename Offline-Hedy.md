@@ -131,4 +131,4 @@ All data concerning the teachers, the students, and their submissions is stored 
 
 If you wish to upgrade Offline Hedy to a newer version, you can simply download the newest version from our Releases page and follow this guide once again to properly install it. Finally, to transfer the data between versions, you should replace the `database.json` file in the folder containing the new version with the `database.json` from the folder containing the version you were previously using. After launching the new version, double-check if all data is still there by logging into your account. If this is not the case please try again!
 
-If you wish to reset all data (for example when a new school year has begun), simply download Offline Hedy once again from our Releases page and install it again.
+If you wish to reset all data (for example when a new school year has begun), simply download Offline Hedy once again from our Releases page.
