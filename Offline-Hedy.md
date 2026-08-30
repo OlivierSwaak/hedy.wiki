@@ -17,7 +17,7 @@ In the following steps [How to download](#how-to-download) and [Installing and l
 
 # How to download
 
-To download Offline Hedy, visit the [Releases page](https://github.com/hedyorg/hedy/releases), click on the latest release, and scroll to the bottom to find a series of zip files under 'Assets' (e.g. `offlinehedy-x.y.z-macos-intel.zip`). The names of these zip files are structured in the following way: `offlinehedy-[Release Name]-[Operating System]-[Architecture].zip`. Please choose the file which fits your operating system. 
+To download Offline Hedy, visit our [Releases page](https://github.com/hedyorg/hedy/releases), click on the latest release, and scroll down to find a series of zip files under 'Assets' (e.g. `offlinehedy-x.y.z-macos-intel.zip`). The names of these zip files are structured in the following way: `offlinehedy-[Release Name]-[Operating System]-[Architecture].zip`. Please choose the file which fits your operating system. 
 
 - `offlinehedy-x.y.z-windows-x64.zip` should work for most Windows systems.
 - To find whether you need the Intel or Silicon build as a MacOS user, please take a look at which processor/chip your system has by going to `About This Mac` found in the dropdown menu from the Apple logo in the top-left corner. If the chip is made by Intel please choose the Intel build, otherwise (if the chip is an M-series processor, like `Apple M4`) please choose the Silicon build.
