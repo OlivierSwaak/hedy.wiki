@@ -117,9 +117,11 @@ You can set up a teacher account by going to `http://localhost/invite/newteacher
 
 <img alt="image" src="https://github.com/user-attachments/assets/6ffff2c0-ff05-4196-bcab-bdfc7ebe46bf" />
 
-nd finally clicking 'Teacher'.
+Then, select 'Teacher' and continue the sign-up process. 
 
-You can also use the built-in teacher accounts we have, with username `teacher1` and password `123456`.
+<img alt="image" src="https://github.com/user-attachments/assets/1e58f90a-6d19-4dc4-bc74-d2d0a915773e" />
+
+You can also use the built-in teacher account we have, with username `teacher1` and password `123456`.
 
 ### Upgrading to a newer version
 
