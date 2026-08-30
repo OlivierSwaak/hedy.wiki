@@ -75,7 +75,7 @@ In the following section the installation instructions shall be split up for eac
 
 <p align="center"><img width="400px" alt="Touch id or password to verify Hedy" src="https://github.com/user-attachments/assets/54543d12-fc63-4f8d-94f3-df9a034ba8e4" /></p>
 
-7. This will finally open a Terminal window which launches Hedy. This is probably followed by a pop-up asking for access to the folder in which hedy is located. Please allow this.
+7. This will finally open a Terminal window which launches Hedy, which is probably followed by a pop-up asking for access to the folder in which hedy is located. Please allow this.
 
 <p align="center"><img width="400px" alt="Allow access folder" src="https://github.com/user-attachments/assets/4178dd00-bfb9-4673-b5f7-4b39bb626e11" /></p>
 
