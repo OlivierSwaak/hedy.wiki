@@ -5,7 +5,7 @@ Offline Hedy is currently available for:
 - MacOS Intel and Silicon
 - Ubuntu x64 and arm64
 
-There are two ways you can use Offline Hedy: you can either download the application on the laptops of every student (individual hosts) or you can use **one** machine to host the application and let each student connect to the host machine via a local network (single host).
+There are two ways you can use Offline Hedy: you can either download the application on the laptops of every student (individual hosts) or you can use **one** machine to host the application and let each student connect to the host machine via a (local) network (single host).
 
 <img alt="Hedy_manual_modes" src="https://github.com/user-attachments/assets/b90977b7-63ca-405a-bf95-b641dca31b97" />
 
